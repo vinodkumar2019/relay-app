@@ -1,4 +1,7 @@
-# Relay
+# Relay (beta)
+
+> Relay is in beta. It works and is used every day, but things may still change between versions and some
+> edges are rough. If something breaks, [open an issue](../../issues).
 
 Relay runs Claude Code on your work while you do something else. You draw a pipeline in the app: what
 starts it, what Claude does at each step, what it waits for, and where it goes next. Relay runs it in
@@ -51,15 +54,15 @@ AI, the editor, the Inbox and Setup.
 
 ## Download
 
-Version 0.1.2. Click your system to download. Older versions are on the [Releases](../../releases) page.
+Version 0.1.3. Click your system to download. Older versions are on the [Releases](../../releases) page.
 
 | System | Download |
 |---|---|
-| macOS, Apple silicon (M1 and later) | [Relay-0.1.2-mac-arm64.dmg](../../releases/download/v0.1.2/Relay-0.1.2-mac-arm64.dmg) |
-| macOS, Intel | [Relay-0.1.2-mac-x64.dmg](../../releases/download/v0.1.2/Relay-0.1.2-mac-x64.dmg) |
-| Windows 10 and 11 (beta) | [Relay-0.1.2-win-x64.exe](../../releases/download/v0.1.2/Relay-0.1.2-win-x64.exe) |
-| Ubuntu and Debian | [Relay-0.1.2-linux-amd64.deb](../../releases/download/v0.1.2/Relay-0.1.2-linux-amd64.deb) |
-| Any Linux | [Relay-0.1.2-linux-x86_64.AppImage](../../releases/download/v0.1.2/Relay-0.1.2-linux-x86_64.AppImage) |
+| macOS, Apple silicon (M1 and later) | [Relay-0.1.3-mac-arm64.dmg](../../releases/download/v0.1.3/Relay-0.1.3-mac-arm64.dmg) |
+| macOS, Intel | [Relay-0.1.3-mac-x64.dmg](../../releases/download/v0.1.3/Relay-0.1.3-mac-x64.dmg) |
+| Windows 10 and 11 (beta) | [Relay-0.1.3-win-x64.exe](../../releases/download/v0.1.3/Relay-0.1.3-win-x64.exe) |
+| Ubuntu and Debian | [Relay-0.1.3-linux-amd64.deb](../../releases/download/v0.1.3/Relay-0.1.3-linux-amd64.deb) |
+| Any Linux | [Relay-0.1.3-linux-x86_64.AppImage](../../releases/download/v0.1.3/Relay-0.1.3-linux-x86_64.AppImage) |
 
 `SHA256SUMS.txt` on each release lists the checksums of every file.
 

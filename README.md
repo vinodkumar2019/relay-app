@@ -18,7 +18,7 @@ Or describe what you want in a sentence and let Claude build the pipeline, or st
 
 ## See it in action
 
-**[Watch the full demo (4.5 minutes, no sound)](media/relay-demo.webm)**: setup, live runs, the library, Build with
+**[Watch the full demo (4.5 minutes, no sound)](https://vinodkumar2019.github.io/relay-app/media/relay-demo.webm)**: setup, live runs, the library, Build with
 AI, the editor, the Inbox and Setup.
 
 **First launch.** Setup checks this computer, shows how to fix what is missing, and adds a first pipeline.

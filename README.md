@@ -11,7 +11,8 @@ For example:
 - **Draft replies, send after I approve.** Drafts answers; nothing is sent until you approve it.
 - **Pull requests waiting on me.** Lists the reviews people asked you for.
 - **Build and ship tasks.** Takes the top task from your board, builds it, opens the pull requests and
-  follows the review until every PR is approved. It never merges and never deploys.
+  follows the review until every PR is approved. Add a merge or deploy step if you want it to do
+  those too.
 
 Or describe what you want in a sentence and let Claude build the pipeline, or start blank.
 
